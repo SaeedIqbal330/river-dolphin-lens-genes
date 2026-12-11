@@ -1,7 +1,6 @@
-"""Evidence and sources for the 55 panel genes (Table S2); imported by build_supplement.py.
-Entries marked [confirm] still need checking against the published version."""
+"""Evidence and sources for the 55 panel genes (Table S2); imported by build_supplement.py."""
 CATMAP = "Shiels et al. (2010) Cat-Map"
-REVIEW = "Shiels & Hejtmancik (2017) [confirm title]"
+REVIEW = "Shiels & Hejtmancik (2017)"
 PHOTO = "Arshavsky et al. (2002)"
 VCYC = "Kiser et al. (2014)"
 RETNET = "RetNet (RRID:SCR_012733)"
@@ -28,7 +27,7 @@ LENS = [
     ("CRYGC", "gamma module", "\u03b3C-crystallin", "Cataract in humans", "Lens role; lens-restricted; ortholog", "H\u00e9on et al. (1999)", "Analysed by position in the \u03b3 cluster"),
     ("CRYGD", "gamma module", "\u03b3D-crystallin", "Cataract in humans", "Lens role; lens-restricted; ortholog", "H\u00e9on et al. (1999)", "Analysed by position in the \u03b3 cluster"),
     ("CRYGS", "gamma module", "\u03b3S-crystallin", "Cortical cataract in humans", "Lens role; lens-restricted; ortholog", "Sun et al. (2005)", "Separate locus, outside the \u03b3 cluster"),
-    ("CRYGF", "gamma module", "\u03b3F-crystallin", "Lens crystallin of the \u03b3 cluster (baseline gene)", "Lens role; lens-restricted; ortholog", "H\u00e9on et al. (1999) [confirm]", "Pseudogene in humans; included as a baseline"),
+    ("CRYGF", "gamma module", "\u03b3F-crystallin", "Lens crystallin of the \u03b3 cluster (baseline gene)", "Lens role; lens-restricted; ortholog", "Brakenhoff et al. (1990)", "Pseudogene in humans; included as a baseline"),
     ("CRYGN", "secondary", "\u03b3N-crystallin", "Expressed in lens fibre cells and in retina (no defect study)", "Lens role (expression); not lens-restricted; ortholog", "Wistow et al. (2005)", "Secondary: also expressed in retina"),
     ("HSF4", "secondary", "Heat-shock transcription factor 4; lens fibre differentiation", "Lamellar and Marner cataract in humans", "Lens role; not lens-restricted; ortholog", "Bu et al. (2002)", "Secondary: also active outside the lens"),
     ("TDRD7", "secondary", "Tudor-domain RNA-granule protein", "Cataract and glaucoma in humans and mice; spermatogenesis arrest in mice", "Lens role; not lens-restricted; ortholog", "Lachke et al. (2011)", "Secondary: important role in testis"),
@@ -85,9 +84,10 @@ def rows():
 FULL_REFS = [
     "Arshavsky, V. Y., Lamb, T. D., & Pugh, E. N. (2002). G proteins and phototransduction. Annual Review of Physiology, 64, 153\u2013187. https://doi.org/10.1146/annurev.physiol.64.082701.102229",
     "Berry, V., Francis, P., Kaushal, S., Moore, A., & Bhattacharya, S. (2000). Missense mutations in MIP underlie autosomal dominant \u2018polymorphic\u2019 and lamellar cataracts linked to 12q. Nature Genetics, 25, 15\u201317.",
-    "Berry, V., et al. (2001). Alpha-B crystallin gene (CRYAB) mutation causes dominant congenital posterior polar cataract in humans. American Journal of Human Genetics, 69, 1141\u20131145. [confirm authors]",
+    "Berry, V., et al. (2001). Alpha-B crystallin gene (CRYAB) mutation causes dominant congenital posterior polar cataract in humans. American Journal of Human Genetics, 69, 1141\u20131145.",
     "Billingsley, G., et al. (2006). CRYBA4, a novel human cataract gene, is also involved in microphthalmia. American Journal of Human Genetics, 79, 702\u2013709.",
     "Blixt, \u00c5., et al. (2000). A forkhead gene, FoxE3, is essential for lens epithelial proliferation and closure of the lens vesicle. Genes & Development, 14, 245\u2013254.",
+    "Brakenhoff, R. H., Aarts, H. J. M., Reek, F. H., Lubsen, N. H., & Schoenmakers, J. G. G. (1990). Human \u03b3-crystallin genes: A gene family on its way to extinction. Journal of Molecular Biology, 216, 519\u2013532.",
     "Bu, L., et al. (2002). Mutant DNA-binding domain of HSF4 is associated with autosomal dominant lamellar and Marner cataract. Nature Genetics, 31, 276\u2013278.",
     "Conley, Y. P., et al. (2000). A juvenile-onset, progressive cataract locus on chromosome 3q21-q22 is associated with a missense mutation in the beaded filament structural protein-2. American Journal of Human Genetics, 66, 1426\u20131431.",
     "H\u00e9on, E., et al. (1999). The \u03b3-crystallins and human cataracts: A puzzle made clearer. American Journal of Human Genetics, 65, 1261\u20131267.",
@@ -98,22 +98,22 @@ FULL_REFS = [
     "Litt, M., et al. (1997). Autosomal dominant cerulean cataract is associated with a chain termination mutation in the human beta-crystallin gene CRYBB2. Human Molecular Genetics, 6, 665\u2013668.",
     "Litt, M., et al. (1998). Autosomal dominant congenital cataract associated with a missense mutation in the human alpha crystallin gene CRYAA. Human Molecular Genetics, 7, 471\u2013474.",
     "Mackay, D., et al. (1999). Connexin46 mutations in autosomal dominant congenital cataract. American Journal of Human Genetics, 64, 1357\u20131364.",
-    "Mackay, D. S., et al. (2002). Cataract associated with a mutation in the beta B1-crystallin gene (CRYBB1). American Journal of Human Genetics, 71, 1216\u20131221. [confirm title]",
+    "Mackay, D. S., et al. (2002). A nonsense mutation in CRYBB1 associated with autosomal dominant cataract linked to human chromosome 22q. American Journal of Human Genetics, 71, 1216\u20131221.",
     "McGowen, M. R., Tsagkogeorga, G., Williamson, J., Morin, P. A., & Rossiter, S. J. (2020). Positive selection and inactivation in the vision and hearing genes of cetaceans. Molecular Biology and Evolution, 37, 2069\u20132083.",
     "Meredith, R. W., Gatesy, J., Emerling, C. A., York, V. M., & Springer, M. S. (2013). Rod monochromacy and the coevolution of cetacean retinal opsins. PLoS Genetics, 9, e1003432.",
-    "Michalakis, S., et al. (2006). Loss of CNGB1 protein leads to olfactory dysfunction and subciliary cyclic nucleotide-gated channel trapping. Journal of Biological Chemistry, 281, 35156\u201335166. [confirm title]",
+    "Michalakis, S., et al. (2006). Loss of CNGB1 protein leads to olfactory dysfunction and subciliary cyclic nucleotide-gated channel trapping. Journal of Biological Chemistry, 281, 35156\u201335166.",
     "Pras, E., et al. (2002). A missense mutation in the LIM2 gene is associated with autosomal recessive presenile cataract in an inbred Iraqi Jewish family. American Journal of Human Genetics, 70, 1363\u20131367.",
     "Ramachandran, R. D., et al. (2007). Autosomal recessive juvenile onset cataract associated with mutation in BFSP1. Human Genetics, 121, 475\u2013482.",
     "Reis, L. M., et al. (2013). Whole exome sequencing in dominant cataract identifies a new causative factor, CRYBA2, and a variety of novel alleles in known genes. Human Genetics, 132, 761\u2013770.",
-    "RetNet, the Retinal Information Network. https://retnet.org/ (RRID:SCR_012733) [add access date]",
-    "Riazuddin, S. A., et al. (2005). Mutations in betaB3-crystallin associated with autosomal recessive cataract in two Pakistani families. Investigative Ophthalmology & Visual Science, 46, 2100\u20132106. [confirm title]",
+    "RetNet, the Retinal Information Network. https://retnet.org/ (RRID:SCR_012733; accessed 11 December 2026)",
+    "Riazuddin, S. A., et al. (2005). Mutations in \u03b2B3-crystallin associated with autosomal recessive cataract in two Pakistani families. Investigative Ophthalmology & Visual Science, 46, 2100\u20132106.",
     "Shiels, A., et al. (1998). A missense mutation in the human connexin50 gene (GJA8) underlies autosomal dominant \u2018zonular pulverulent\u2019 cataract, on chromosome 1q. American Journal of Human Genetics, 62, 526\u2013532.",
     "Shiels, A., Bennett, T. M., & Hejtmancik, J. F. (2010). Cat-Map: Putting cataract on the map. Molecular Vision, 16, 2007\u20132015.",
-    "Shiels, A., & Hejtmancik, J. F. (2017). Mutations and mechanisms in congenital and age-related cataracts. Experimental Eye Research, 156, 95\u2013102. [confirm]",
+    "Shiels, A., & Hejtmancik, J. F. (2017). Mutations and mechanisms in congenital and age-related cataracts. Experimental Eye Research, 156, 95\u2013102.",
     "Springer, M. S., et al. (2016). Inactivation of cone-specific phototransduction genes in rod monochromatic cetaceans. Frontiers in Ecology and Evolution, 4, 61.",
     "Sun, H., et al. (2005). Gamma-S crystallin gene (CRYGS) mutation causes dominant progressive cortical cataract in humans. Journal of Medical Genetics, 42, 706\u2013710.",
     "Wen, Y., Sachs, G., & Athmann, C. (2000). A novel lens epithelium gene, LEP503, is highly conserved in different vertebrate species and is developmentally regulated in postnatal rat lens. Experimental Eye Research, 70, 159\u2013168.",
-    "Wen, Y., et al. (2001). Lens epithelial cell mRNA, LEP503, is expressed specifically in lens epithelium (title to confirm). Gene, 269, 61\u201371. [confirm title]",
+    "Wen, Y., Ibaraki, N., Reddy, V. N., & Sachs, G. (2001). Functional analysis of the promoter and chromosomal localization for human LEP503, a novel lens epithelium gene. Gene, 269, 61\u201371.",
     "Wistow, G., et al. (2005). \u03b3N-crystallin and the evolution of the \u03b2\u03b3-crystallin superfamily in vertebrates. FEBS Journal, 272, 2276\u20132291.",
     "Wyatt, K., et al. (2006). Lengsin is a survivor of an ancient family of class I glutamine synthetases re-engineered by evolution for a role in the vertebrate lens. Structure, 14, 1823\u20131834.",
     "Wyatt, K., et al. (2008). A role for lengsin, a recruited enzyme, in terminal differentiation in the vertebrate lens. Journal of Biological Chemistry, 283, 6607\u20136615.",
