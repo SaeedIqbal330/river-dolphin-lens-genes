@@ -1,0 +1,14 @@
+# Trees and dating: IQ-TREE (branch lengths on the fixed species tree) and PAML codeml.
+# gene_trees.py and date_losses.py run in river-dolphin-lens and call these programs from this environment
+# (IQTREE and CODEML default to ~/miniforge3/envs/phylo/bin/...; set IQTREE=/path or CODEML=/path otherwise).
+# Full package list: lock/phylo.txt.   Create with:  conda env create -f envs/phylo.yml
+name: phylo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.14.10
+  - iqtree=3.1.4
+  - paml=4.10.10
+  - matplotlib=3.11.2
+  - pandas=3.1.0

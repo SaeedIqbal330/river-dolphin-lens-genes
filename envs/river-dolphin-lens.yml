@@ -1,0 +1,19 @@
+# Main environment: gene panels, Miniprot mapping, gene calls, break location, read checks, CDS extraction,
+# MACSE alignments, HyPhy RELAX. Versions as used (Table S4); the full package list is in lock/river-dolphin-lens.txt.
+# Create with:  conda env create -f envs/river-dolphin-lens.yml
+name: river-dolphin-lens
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.14.9
+  - ncbi-datasets-cli=18.39.0
+  - miniprot=0.18
+  - gffread=0.12.9
+  - minimap2=2.31
+  - samtools=1.24
+  - bcftools=1.24
+  - sra-tools=3.4.1
+  - biopython=1.88
+  - macse=2.07
+  - hyphy=2.5.103

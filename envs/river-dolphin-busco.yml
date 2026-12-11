@@ -1,0 +1,9 @@
+# BUSCO only (kept separate because of its dependencies). Full package list: lock/river-dolphin-busco.txt.
+# Create with:  conda env create -f envs/river-dolphin-busco.yml
+name: river-dolphin-busco
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13.16
+  - busco=6.1.0

@@ -1,0 +1,10 @@
+# Small environment for the supplement builder (scripts/supplement/build_supplement.py). The workbook was built with
+# openpyxl 3.1.5; the rebuilt builder was checked with pandas 3.0.5 and openpyxl 3.1.5 (Python 3.13).
+# Create with:  conda env create -f envs/supplement.yml
+name: supplement
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pandas=3.0.5
+  - openpyxl=3.1.5

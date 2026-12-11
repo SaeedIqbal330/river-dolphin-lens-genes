@@ -1,0 +1,5 @@
+species	accession	role	habitat
+Homo_sapiens	GCF_000001405.40	gamma_check	terrestrial
+Sus_scrofa	GCF_054392235.1	gamma_check	terrestrial
+Ovis_aries	GCF_016772045.2	gamma_check	terrestrial
+Canis_lupus_familiaris	GCF_011100685.1	gamma_check	terrestrial

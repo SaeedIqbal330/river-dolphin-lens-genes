@@ -1,0 +1,56 @@
+gene	tier	reference_rule	species_used	gene_id	protein	length_aa	human_target_aa	difference	notes
+CRYAA	core	Orcinus_orca	Bos taurus	281718	NP_776714.1	173	173	+0%	Orcinus orca: closest isoform 214 aa vs target 173 aa, outside 10%; Tursiops truncatus: closest isoform 214 aa vs target 173 aa, outside 10%; MOVED
+CRYBA1	core	Orcinus_orca	Bos taurus	282202	NP_776948.1	215	215	+0%	documented exception: target 215 aa; Orcinus orca: closest isoform 260 aa vs target 215 aa, outside 2%; Tursiops truncatus: closest isoform 198 aa vs target 215 aa, outside 2%; MOVED
+CRYBA2	core	Orcinus_orca	Orcinus orca	101287012	XP_033279093.1	197	197	+0%	
+CRYBA4	core	Orcinus_orca	Orcinus orca	101290425	XP_033268707.1	204	196	+4%	
+CRYBB1	core	Orcinus_orca	Orcinus orca	101269353	XP_004283825.1	242	252	-4%	
+CRYBB2	core	Orcinus_orca	Orcinus orca	101271324	XP_049553782.1	205	205	+0%	
+CRYBB3	core	Orcinus_orca	Orcinus orca	101271569	XP_033268772.1	211	211	+0%	
+BFSP1	core	Orcinus_orca	Bos taurus	281644	XP_005214381.2	643	665	-3%	Orcinus orca: closest isoform 734 aa vs target 665 aa, outside 10%; Tursiops truncatus: closest isoform 734 aa vs target 665 aa, outside 10%; MOVED
+BFSP2	core	Orcinus_orca	Orcinus orca	101272035	XP_004278966.1	415	415	+0%	
+MIP	core	Orcinus_orca	Orcinus orca	101281092	XP_004274190.1	263	263	+0%	
+LIM2	core	Orcinus_orca	Orcinus orca	101272999	XP_033273654.1	173	173	+0%	documented exception: target 173 aa
+GJA3	core	Orcinus_orca	Orcinus orca	101287268	XP_004281849.1	410	435	-6%	
+GJA8	core	Orcinus_orca	Orcinus orca	101289788	XP_004285851.1	448	433	+3%	
+LGSN	core	Orcinus_orca	Bos taurus	538526	XP_059731842.1	502	509	-1%	Orcinus orca: closest isoform 574 aa vs target 509 aa, outside 10%; Tursiops truncatus: closest isoform 605 aa vs target 509 aa, outside 10%; MOVED
+LENEP	core	Orcinus_orca	Orcinus orca	117198368	XP_033270497.1	61	61	+0%	
+FOXE3	core	Orcinus_orca	Orcinus orca	101270713	XP_004273942.1	317	319	-1%	
+CRYGB	gamma_module	Bos_taurus	Bos taurus	281720	NP_001013612.1	175	175	+0%	
+CRYGC	gamma_module	Bos_taurus	Bos taurus	281722	NP_001013613.1	174	174	+0%	
+CRYGD	gamma_module	Bos_taurus	Bos taurus	281723	NP_776716.1	174	174	+0%	
+CRYGS	gamma_module	Bos_taurus	Bos taurus	281724	NP_776717.1	178	178	+0%	
+CRYGF	gamma_baseline	Bos_taurus	Bos taurus	538688	XP_002685588.1	174	-	n/a	Bos taurus: accepted unnamed LOC538688 (gamma-crystallin F); no human isoform; longest used
+CRYGN	secondary	Orcinus_orca	Tursiops truncatus	101334131	XP_073666213.1	183	182	+1%	Orcinus orca: closest isoform 341 aa vs target 182 aa, outside 10%; MOVED
+HSF4	secondary	Orcinus_orca	Orcinus orca	101271300	XP_004280919.1	490	492	-0%	
+TDRD7	secondary	Orcinus_orca	Orcinus orca	101282903	XP_012389113.1	1101	1098	+0%	
+CRYAB	control	Orcinus_orca	Orcinus orca	101274522	XP_004273462.1	175	175	+0%	
+RHO	retention	Orcinus_orca	Orcinus orca	101274893	XP_004284353.1	348	348	+0%	
+GNAT1	retention	Orcinus_orca	Orcinus orca	101275993	XP_004267874.1	350	350	+0%	
+GNGT1	retention	Orcinus_orca	Orcinus orca	101269282	XP_004265640.1	74	74	+0%	
+PDE6A	retention	Orcinus_orca	Orcinus orca	101273566	XP_004280408.1	861	860	+0%	
+PDE6B	retention	Orcinus_orca	Orcinus orca	101277401	XP_004265250.2	856	868	-1%	
+PDE6G	retention	Orcinus_orca	Orcinus orca	101272451	XP_004275616.1	87	87	+0%	
+CNGA1	retention	Orcinus_orca	Orcinus orca	101276081	XP_049565419.1	690	686	+1%	
+CNGB1	retention_flagged	Orcinus_orca	Orcinus orca	101275567	XP_049558816.1	1319	1251	+5%	
+SAG	retention	Orcinus_orca	Orcinus orca	101278509	XP_049567900.1	404	405	-0%	
+GRK1	retention	Orcinus_orca	Orcinus orca	101275444	XP_004273633.1	564	563	+0%	
+RCVRN	retention	Orcinus_orca	Orcinus orca	101273694	XP_004266890.1	202	200	+1%	
+GUCA1A	retention	Orcinus_orca	Orcinus orca	101273697	XP_004267652.1	205	201	+2%	
+GUCY2D	retention	Orcinus_orca	Orcinus orca	101282297	XP_004266930.2	1122	1103	+2%	
+ABCA4	retention	Orcinus_orca	Orcinus orca	101273737	XP_049569965.1	2275	2273	+0%	
+RPE65	retention	Orcinus_orca	Tursiops truncatus	101328451	XP_033721013.1	533	533	+0%	Orcinus orca: closest isoform 441 aa vs target 533 aa, outside 10%; MOVED
+LRAT	retention	Orcinus_orca	Orcinus orca	101278519	XP_004263701.1	230	230	+0%	
+RLBP1	retention	Orcinus_orca	Orcinus orca	101286216	XP_033258726.1	317	317	+0%	
+RDH5	retention	Orcinus_orca	Orcinus orca	101272361	XP_004274246.1	318	318	+0%	
+RGR	retention	Orcinus_orca	Orcinus orca	101286123	XP_033290074.1	295	295	+0%	
+RBP3	retention	Orcinus_orca	Orcinus orca	101282638	XP_004286547.2	1286	1247	+3%	
+OPN1SW	positive_control	Bos_taurus	Bos taurus	282294	NP_776992.1	349	345	+1%	
+OPN1LW	positive_control	Bos_taurus	Bos taurus	282293	NP_776991.1	364	364	+0%	
+GNAT2	positive_control	Bos_taurus	Bos taurus	281795	NP_776751.1	354	354	+0%	
+PDE6C	positive_control	Bos_taurus	Bos taurus	281975	NP_776844.1	855	858	-0%	
+PDE6H	positive_control	Bos_taurus	Bos taurus	281978	NP_776847.1	83	83	+0%	
+CNGA3	positive_control	Bos_taurus	Bos taurus	281701	NP_776704.1	706	749	-6%	
+CNGB3	positive_control	Bos_taurus	Bos taurus	519225	XP_015330040.2	770	809	-5%	
+ARR3	positive_control	Bos_taurus	Bos taurus	281011	NP_776419.2	392	388	+1%	
+GRK7	positive_control	Bos_taurus	Bos taurus	281802	NP_776757.1	552	553	-0%	
+GUCY2F	positive_control	Bos_taurus	Bos taurus	282246	NP_776974.1	1103	1108	-0%	
