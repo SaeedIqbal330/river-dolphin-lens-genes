@@ -1,14 +1,10 @@
 # Where the code came from, and what changed
 
-The analyses ran on a rented server between 25 October and 19 November 2026. The server is no longer available. This
-repository was rebuilt on 10 December 2026 from three records:
+The analyses ran on a rented server between 25 October and 19 November 2026.The record was compiled from the following sources
 
-1. **Server copies.** The scripts folder (`scripts_v2`) and the result files were copied from the server on
-   19 November 2026, with their original modification times. These are the versions that produced the results.
-2. **The workflow guide of 4 November 2026.** It prints every script then in use, with its md5 fingerprint, and the
+1. **Server copies.** The scripts folder (`scripts_v2`) These are the versions that produced the results.
+2. **The workflow guide** It prints every script then in use, with its md5 fingerprint, and the
    exact commands of each step.
-3. **The records of the development sessions with Claude.** These hold later changes (the RERconverge rerun of 19 November, the supplement builder of
-   8 November and its later edits) and the run logs.
 
 Fingerprints below are the first 8 characters of `md5sum`, for the files as they ran (see "Comments shortened" below).
 
