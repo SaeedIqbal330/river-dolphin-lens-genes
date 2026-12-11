@@ -68,6 +68,12 @@ Header comments and docstrings were cut to short usage notes, and three view-onl
 disk and memory checks) were dropped from `commands_reference.sh`. Nothing else changed: each Python script parses to
 the same code as before (docstrings aside), and every non-comment line of the shell and R scripts is unchanged.
 
+### Table S2 references checked (11 December 2026)
+
+The references in `panel_evidence.py` that were marked for checking were checked against Crossref and PubMed. Two
+titles were corrected (Mackay et al. 2002; Wen et al. 2001). The source for the human CRYGF pseudogene changed from
+Héon et al. (1999), which does not say so, to Brakenhoff et al. (1990). RetNet's access date was added.
+
 ## Dropped (dead ends, or superseded)
 
 - `call_genes_v1.py`, `patch_callgenes.py`, `patch_overrides.py`: patch scripts, already applied to `call_genes.py` and
